@@ -74,3 +74,7 @@ to flash, and replug to boot afterwards (the adapter can't reset the chip).
 
 Register the device on the hub with its config and an application image (see
 the [iot-hub README](https://github.com/richardjkendall/iot-hub#device-lifecycle)).
+
+## License
+
+MIT – see [LICENSE](LICENSE).
